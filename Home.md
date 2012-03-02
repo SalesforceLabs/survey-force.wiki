@@ -1,5 +1,3 @@
-Welcome!
-
 # Post Install Guide - Public Facing Surveys
 
 ## General Surveys
