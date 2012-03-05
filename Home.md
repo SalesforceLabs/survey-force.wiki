@@ -13,3 +13,4 @@
 1. Complete "General Surveys" steps.
 1. Check "Read" access for "Contact" object.
 1. Check "Read" access for "Case" object.
+1. Private OWD? [Check this thread.](http://boards.developerforce.com/t5/Force-com-Labs-Development-and/Survey-Force-Question/m-p/407457#M1197)
